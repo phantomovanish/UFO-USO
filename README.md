@@ -34,6 +34,7 @@ The full phrasebook, with meanings, is in [docs/Phrasebook.md](docs/Phrasebook.m
 13. **Sole ownership was never the aim; we are scribes.**
 14. **A solid silo, spring-loaded: compress it and get three times the pop.**
 15. **The math that builds the model is not the math that tests the full scale.**
+16. **No Tower of Babel — a foot high for every thousand feet wide.**
 
 ## Coined terms
 

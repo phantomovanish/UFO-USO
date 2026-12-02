@@ -51,6 +51,9 @@ Capacity held under pressure releases with interest. Restraint is storage, not l
 **15. The math that builds the model is not the math that tests the full scale.**
 A model is a hypothesis with a shape. The sea, the sky and the body test it at full size, where the error bars are made of people.
 
+**16. No Tower of Babel — a foot high for every thousand feet wide.**
+The base is inclusion; the height is vanity. Evidence is heavy, so the foundation spreads the load: many arms, one tale, low and wide.
+
 ## The coined terms
 
 **Field Observation (FO).** A dated, located, sourced record of what was seen or measured, in the observer's first person. Numbered `FO-YYYY-NNN`, shelved as Open until an operation touches it.
