@@ -32,6 +32,7 @@ The full phrasebook, with meanings, is in [docs/Phrasebook.md](docs/Phrasebook.m
 11. **Ingenious is a brief of genius; genius is ingenuity sustained.**
 12. **Base 10, pi no rounding.**
 13. **Sole ownership was never the aim; we are scribes.**
+14. **A solid silo, spring-loaded: compress it and get three times the pop.**
 
 ## Coined terms
 

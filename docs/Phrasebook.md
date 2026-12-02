@@ -45,6 +45,9 @@ Metric, decimal, and π carried unrounded — the circle is not approximated in 
 **13. Sole ownership was never the aim; we are scribes.**
 The math is God's; the hand writes it down; the four voices sign it. The work belongs to its source, not to the hand.
 
+**14. A solid silo, spring-loaded: compress it and get three times the pop.**
+Capacity held under pressure releases with interest. Restraint is storage, not loss; the pop is the proof, not the display.
+
 ## The coined terms
 
 **Field Observation (FO).** A dated, located, sourced record of what was seen or measured, in the observer's first person. Numbered `FO-YYYY-NNN`, shelved as Open until an operation touches it.
