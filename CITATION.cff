@@ -1,0 +1,29 @@
+cff-version: 1.2.0
+message: "If you use or discuss this record, please cite it as below."
+title: "UFO-USO: Uniquea Field Observations and Uniquea Scientific Operations"
+type: dataset
+authors:
+  - family-names: Griffin
+    given-names: Stephen M.
+    alias: Phantom.O.Vanish
+    orcid: "https://orcid.org/0009-0005-8386-3999"
+repository-code: "https://github.com/phantomovanish/UFO-USO"
+url: "https://github.com/phantomovanish/UFO-USO"
+version: "0.1.0"
+date-released: 2026-12-01
+abstract: >-
+  The field wing of the Uniquea archive: two kinds of records and one ledger. Field Observations
+  (FO) are dated, located, sourced records of what was seen or measured. Scientific Operations (SO)
+  are numbered, reproducible procedures with inputs, method, outputs and error bars. Every entry is
+  numbered, dated and shelved under HAT (Honest, Accurate, Truth); corrections are kept beside what
+  they correct. The mother archive is https://github.com/phantomovanish/Uniquea (DOI
+  10.5281/zenodo.24212673).
+keywords:
+  - Uniquea
+  - UFO-USO
+  - field observation
+  - scientific operation
+  - the Ledger
+  - HAT
+  - reproducibility
+  - open science

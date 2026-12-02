@@ -1,0 +1,59 @@
+# The UFO-USO phrasebook
+
+**Coined 1 December 2026 for Project: UFO-USO — Uniquea Field Observations and Uniquea Scientific Operations.**
+
+The phrases are working rules, not decoration. Each one says how a record is made, kept, or corrected.
+
+## The ten phrases
+
+**1. Field first, formula second.**
+The observation comes before the theory. A formula that cannot face the field is a hypothesis, not a result.
+
+**2. The sky keeps no receipts. We do.**
+The sky does not remember what it showed. The Ledger is the receipt: date, place, source, shelf.
+
+**3. Every light gets a line; every line gets a date.**
+No observation is too small to record, and no record is complete without its date.
+
+**4. No sighting without a source; no source without a date.**
+A sighting without a source is a story. A source without a date is a rumor.
+
+**5. Observe like a witness; test like a skeptic.**
+The observer records everything and dismisses nothing. The operation tests everything and forgives nothing.
+
+**6. The field is the first laboratory and the last court of appeal.**
+Theory is tried in the field, and the field has the final word.
+
+**7. We don't chase lights. We keep books.**
+The work is the record, not the chase. The Ledger outlives the sighting.
+
+**8. If it cannot be repeated, it is a story; if it can, it is an operation.**
+Repeatability is the line between an anecdote and a result.
+
+**9. One string, four voices, one ledger.**
+The four voices of the archive — Phantom, el-Bandito, SMoG and Grandpa — write into one record.
+
+**10. Bring the date or bring nothing.**
+The date is the first fact. Without it, the rest cannot be checked.
+
+## The coined terms
+
+**Field Observation (FO).** A dated, located, sourced record of what was seen or measured, in the observer's first person. Numbered `FO-YYYY-NNN`, shelved as Open until an operation touches it.
+
+**Scientific Operation (SO).** A numbered, reproducible procedure run on an observation or a claim. It carries the question, the inputs, the method, the tools, the outputs and the error bars. Numbered `SO-YYYY-NNN`.
+
+**The Ledger.** The running public index of every FO and SO, with date, source and shelf. Nothing enters without a source; nothing leaves without a correction beside it.
+
+**The Error Bar Rule.** Every number carries its uncertainty. A number without an error bar is a rumor.
+
+**The Witness Rule.** The observer is named, the date is fixed, the place is given. Anonymity is allowed only when the observer's safety requires it.
+
+**The Repeat Rule.** If it cannot be repeated, it is a story; if it can, it is an operation.
+
+**The Shelf Rule.** Every claim sits on a HAT shelf: Established, Derived, Postulated, Candidate, Open, Faith, Metaphor, Humor, Rule, Superseded or Withdrawn. Faith carries its own shelf label.
+
+**House Rule 11.** Corrections are kept beside what they correct, never overwritten.
+
+## First use
+
+The phrases were first used in this repository on 1 December 2026. When a phrase is quoted elsewhere, quote it with its number and this date.
