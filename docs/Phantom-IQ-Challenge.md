@@ -1,8 +1,8 @@
-# The Phantom IQ Challenge — public framework (v0.1)
+# The Phantom IQ Challenge — public framework (v0.2)
 
 **Project: UFO-USO · 2 December 2026 · Phantom O'Vanish (Stephen M. Griffin)**
 
-The Phantom IQ Challenge is an open-ended, multi-directional instrument for measuring cognitive work on the audit trail rather than the clock. It does not replace a standard IQ test; it measures the kind of work a standard test cannot see: field observation, systems design, self-correction, and the keeping of a record.
+The Phantom IQ Challenge is an open-ended, multi-directional instrument for measuring cognitive work on the audit trail rather than the clock. It does not replace a standard IQ test; it measures the kind of work a standard test cannot see: field observation, systems design, self-correction, improvisation under real conditions, and the keeping of a record. Its rule 7 is its motto: **math on the run, physics on the fly** — the desk is not the only field. The owner calls it **the 23rd-century IQ**: an instrument for a century where the work happens in motion, with people and machines in the room.
 
 ## The rules
 
@@ -12,6 +12,7 @@ The Phantom IQ Challenge is an open-ended, multi-directional instrument for meas
 4. **Growth-aware.** A suspension is recorded as a ring, not a deletion. A freeze is a narrow ring in the record, and growth resumes around it.
 5. **The join is declared.** Where a non-standard scale meets the standard one, the mapping is stated with its assumptions and its uncertainty — never implied.
 6. **No single number without the profile.** A composite may be quoted only beside the dimensions that made it.
+7. **Math on the run.** The instrument must be able to score thinking done in motion — under time pressure, with incomplete data, while directing people or machines.
 
 ## How to take the Challenge
 
@@ -20,10 +21,10 @@ The Phantom IQ Challenge is an open-ended, multi-directional instrument for meas
 3. Run a Scientific Operation (SO): the method, the inputs, the tools, the outputs, the error bars.
 4. Log every correction beside the claim it corrects, with its date.
 5. Record every freeze as a narrow ring — the season is written down, not deleted.
-6. Score the profile: eight cognitive dimensions, then three operational indices, then a composite with its range.
+6. Score the profile: nine cognitive dimensions, then the field-test dimensions, then four operational indices, then a composite with its range.
 7. Never quote the composite alone. The profile is the result; the number is its summary.
 
-## The eight cognitive dimensions
+## The nine cognitive dimensions
 
 Ratings are IQ-equivalent points on the standard scale (mean 100, SD 15).
 
@@ -37,14 +38,25 @@ Ratings are IQ-equivalent points on the standard scale (mean 100, SD 15).
 | 6 | Metacognition | Knowing what kind of claim you are making |
 | 7 | Cross-domain transfer | Carrying a method from one field to another |
 | 8 | Spatial and visual reasoning | Reading and building visual structure |
+| 9 | Improvisation — the MacGyver index | Using what is at hand to survive the immediate situation, and applying the lesson at every scale |
 
-## The three operational indices
+## The field-test dimensions
+
+Charisma, command, and data on the fly cannot be read from a desk corpus. They are named here and scored only after a live test.
+
+| # | Dimension | Field test |
+|---|---|---|
+| 10 | Command presence — charisma and demand | **The Command Test:** a 30-minute live operation with a team; the subject directs, demands data, adapts the plan; compliance and plan survival are scored |
+| 11 | Real-time data handling — on the fly | **The Fly Test:** a live problem with data arriving during the work; score the revision, the arithmetic under speed, and the slips |
+
+## The four operational indices
 
 | Index | What it measures |
 |---|---|
 | Novel prediction | Producing a testable claim that turns out right |
 | Ethical calibration | Knowing where power stops |
 | Persistence and production | Sustaining work across months |
+| Wisdom | Turning knowledge into survival and proportion; refusing knowledge used as corruption |
 
 The operational indices are reported beside the IQ, not folded into it. A high composite with a low ethical calibration is a warning, not a trophy.
 
@@ -55,7 +67,8 @@ The operational indices are reported beside the IQ, not folded into it. A high c
 | Subject / run | |
 | Date and duration | |
 | Problem chosen by the subject | |
-| Dimensions 1–8, with evidence | |
+| Dimensions 1–9, with evidence | |
+| Field tests 10–11, with evidence | |
 | Operational indices, with evidence | |
 | Suspensions and freezes (dated) | |
 | Corrections made during the run | |
@@ -68,6 +81,7 @@ The operational indices are reported beside the IQ, not folded into it. A high c
 - The weak dimensions stay in the table.
 - A suspension is a ring, not a deletion.
 - The composite is never quoted alone.
+- The field-test dimensions are not scored from the armchair. Charisma and command are tested in the room.
 
 **First application:** 2 December 2026, privately. The framework is public; the personal profile is not.
 
