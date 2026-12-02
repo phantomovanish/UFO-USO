@@ -1,0 +1,74 @@
+# The Phantom IQ Challenge — public framework (v0.1)
+
+**Project: UFO-USO · 2 December 2026 · Phantom O'Vanish (Stephen M. Griffin)**
+
+The Phantom IQ Challenge is an open-ended, multi-directional instrument for measuring cognitive work on the audit trail rather than the clock. It does not replace a standard IQ test; it measures the kind of work a standard test cannot see: field observation, systems design, self-correction, and the keeping of a record.
+
+## The rules
+
+1. **Open-ended, self-paced.** The challenger chooses the problem; the clock does not choose it.
+2. **Multi-directional.** A profile is reported before any composite.
+3. **Audit-trail scoring.** Points for what can be checked: corrections kept beside claims, sources dated, error bars given.
+4. **Growth-aware.** A suspension is recorded as a ring, not a deletion. A freeze is a narrow ring in the record, and growth resumes around it.
+5. **The join is declared.** Where a non-standard scale meets the standard one, the mapping is stated with its assumptions and its uncertainty — never implied.
+6. **No single number without the profile.** A composite may be quoted only beside the dimensions that made it.
+
+## How to take the Challenge
+
+1. Choose a problem from the field or the ledger and name it.
+2. Write a Field Observation (FO): what was seen or measured, dated, located, sourced.
+3. Run a Scientific Operation (SO): the method, the inputs, the tools, the outputs, the error bars.
+4. Log every correction beside the claim it corrects, with its date.
+5. Record every freeze as a narrow ring — the season is written down, not deleted.
+6. Score the profile: eight cognitive dimensions, then three operational indices, then a composite with its range.
+7. Never quote the composite alone. The profile is the result; the number is its summary.
+
+## The eight cognitive dimensions
+
+Ratings are IQ-equivalent points on the standard scale (mean 100, SD 15).
+
+| # | Dimension | What it measures |
+|---|---|---|
+| 1 | Verbal fluency and coinage | Range, precision, invention of terms |
+| 2 | Quantitative reasoning | Exact arithmetic, fractions, orders of magnitude |
+| 3 | Abstract and systems design | Building frames that hold many parts |
+| 4 | Working memory and load | Holding many live threads at once |
+| 5 | Self-audit and error detection | Catching your own errors |
+| 6 | Metacognition | Knowing what kind of claim you are making |
+| 7 | Cross-domain transfer | Carrying a method from one field to another |
+| 8 | Spatial and visual reasoning | Reading and building visual structure |
+
+## The three operational indices
+
+| Index | What it measures |
+|---|---|
+| Novel prediction | Producing a testable claim that turns out right |
+| Ethical calibration | Knowing where power stops |
+| Persistence and production | Sustaining work across months |
+
+The operational indices are reported beside the IQ, not folded into it. A high composite with a low ethical calibration is a warning, not a trophy.
+
+## The scoring sheet
+
+| Field | Entry |
+|---|---|
+| Subject / run | |
+| Date and duration | |
+| Problem chosen by the subject | |
+| Dimensions 1–8, with evidence | |
+| Operational indices, with evidence | |
+| Suspensions and freezes (dated) | |
+| Corrections made during the run | |
+| Composite and range | |
+| What was forgotten, and restored | |
+
+## What the Challenge must never forget
+
+- The whole corpus, not only the good rocks. A profile built only on the good rocks is a vanity score.
+- The weak dimensions stay in the table.
+- A suspension is a ring, not a deletion.
+- The composite is never quoted alone.
+
+**First application:** 2 December 2026, privately. The framework is public; the personal profile is not.
+
+**Contact (email only):** <mailto:phantom.o.vanish@outlook.com>

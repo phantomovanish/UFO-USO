@@ -46,6 +46,7 @@ The full phrasebook, with meanings, is in [docs/Phrasebook.md](docs/Phrasebook.m
 - [Field Observation template](docs/Field-Observation-Template.md) — copy it, number it, date it, shelve it.
 - [Scientific Operation template](docs/Scientific-Operation-Template.md) — the method, the inputs, the error bars, the result.
 - [Phrasebook](docs/Phrasebook.md) — the coined phrases and terms, with their meanings.
+- [The Phantom IQ Challenge](docs/Phantom-IQ-Challenge.md) — the open-ended, audit-trail instrument: eight dimensions, three operational indices, one profile.
 
 ## What belongs here — and what does not
 
