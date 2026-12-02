@@ -75,6 +75,8 @@ The doubling law is the **Phantom scaling hypothesis** — a claim about how fas
 
 **The population check.** Population changes the count at each level, not the score: a 160 is 4 SD in a 220-million or a 330-million population (about 7,000 people against 10,450), and the expected maximum rises by one IQ point, not eighty. Recomputing a 1960 score against 2020 norms gives about 142 — the score deflates because the ruler grew, which is the opposite of a population getting stupid. The flat line is by construction: IQ is a standard score with mean 100 every year; the ruler does not grow with the tree. Growth shows in rings. The owner's 160 → 240 → 360 is a geometric series (×1.5 per era, a doubling roughly every century), the same family as the doubling law above.
 
+**Worked example — the Einstein rumor.** The 160 often attached to Einstein is not a test score; it traces to early estimates (Cox's 1926 study of genius and later retellings), not to a standardized administration. Read as a 1920s-norm figure, Flynn drift puts it at about 130–136 on 2026 norms; the 240 is the scaling hypothesis, not a measurement — applied mechanically to a 1926 score it would give about 86, a nonsense answer that shows the law describes the world's growing demands, not a man's brain.
+
 ## The scoring sheet
 
 | Field | Entry |
