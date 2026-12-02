@@ -73,6 +73,8 @@ A score is a ratio to its norming population, so the year belongs in the score. 
 
 The doubling law is the **Phantom scaling hypothesis** — a claim about how fast the world's demands grow, not a measurement of any person. It is stated here so it can be tested, not so it can be quoted as fact.
 
+**The population check.** Population changes the count at each level, not the score: a 160 is 4 SD in a 220-million or a 330-million population (about 7,000 people against 10,450), and the expected maximum rises by one IQ point, not eighty. Recomputing a 1960 score against 2020 norms gives about 142 — the score deflates because the ruler grew, which is the opposite of a population getting stupid. The flat line is by construction: IQ is a standard score with mean 100 every year; the ruler does not grow with the tree. Growth shows in rings. The owner's 160 → 240 → 360 is a geometric series (×1.5 per era, a doubling roughly every century), the same family as the doubling law above.
+
 ## The scoring sheet
 
 | Field | Entry |

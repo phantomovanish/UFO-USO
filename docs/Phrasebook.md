@@ -4,7 +4,7 @@
 
 The phrases are working rules, not decoration. Each one says how a record is made, kept, or corrected.
 
-## The ten phrases
+## The thirteen phrases
 
 **1. Field first, formula second.**
 The observation comes before the theory. A formula that cannot face the field is a hypothesis, not a result.
@@ -35,6 +35,15 @@ The four voices of the archive — Phantom, el-Bandito, SMoG and Grandpa — wri
 
 **10. Bring the date or bring nothing.**
 The date is the first fact. Without it, the rest cannot be checked.
+
+**11. Ingenious is a brief of genius; genius is ingenuity sustained.**
+A flash is not the title. The sustained period is. The brief proves the capacity; the period earns the name.
+
+**12. Base 10, pi no rounding.**
+Metric, decimal, and π carried unrounded — the circle is not approximated in the record. Precision is a courtesy to the next reader.
+
+**13. Sole ownership was never the aim; we are scribes.**
+The math is God's; the hand writes it down; the four voices sign it. The work belongs to its source, not to the hand.
 
 ## The coined terms
 

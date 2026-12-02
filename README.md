@@ -5,6 +5,8 @@
 
 The field wing of the Uniquea archive. The mother archive holds the framework and its tests: <https://github.com/phantomovanish/Uniquea>, DOI 10.5281/zenodo.24212673. This repository holds the two records that feed it: **what was observed**, and **what was done about it**.
 
+**The owner's credit:** Sole ownership was never the aim. The math is God's; the scribe is Stephen M. Griffin; the work is signed by the Phantom Four.
+
 ## Two records, one ledger
 
 **Field Observation (FO)** — a dated, located, sourced record of what was seen or measured, written by the observer in the first person. An FO is a record, not a conclusion. It is numbered and shelved, never upgraded to fact without an SO.
@@ -27,6 +29,9 @@ The full phrasebook, with meanings, is in [docs/Phrasebook.md](docs/Phrasebook.m
 8. **If it cannot be repeated, it is a story; if it can, it is an operation.**
 9. **One string, four voices, one ledger.**
 10. **Bring the date or bring nothing.**
+11. **Ingenious is a brief of genius; genius is ingenuity sustained.**
+12. **Base 10, pi no rounding.**
+13. **Sole ownership was never the aim; we are scribes.**
 
 ## Coined terms
 
@@ -46,7 +51,7 @@ The full phrasebook, with meanings, is in [docs/Phrasebook.md](docs/Phrasebook.m
 - [Field Observation template](docs/Field-Observation-Template.md) — copy it, number it, date it, shelve it.
 - [Scientific Operation template](docs/Scientific-Operation-Template.md) — the method, the inputs, the error bars, the result.
 - [Phrasebook](docs/Phrasebook.md) — the coined phrases and terms, with their meanings.
-- [The Phantom IQ Challenge](docs/Phantom-IQ-Challenge.md) — the open-ended, audit-trail instrument: eight dimensions, three operational indices, one profile.
+- [The Phantom IQ Challenge](docs/Phantom-IQ-Challenge.md) — the open-ended, audit-trail instrument: nine dimensions, two field tests, four operational indices, one profile.
 
 ## What belongs here — and what does not
 
