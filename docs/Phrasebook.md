@@ -48,6 +48,9 @@ The math is God's; the hand writes it down; the four voices sign it. The work be
 **14. A solid silo, spring-loaded: compress it and get three times the pop.**
 Capacity held under pressure releases with interest. Restraint is storage, not loss; the pop is the proof, not the display.
 
+**15. The math that builds the model is not the math that tests the full scale.**
+A model is a hypothesis with a shape. The sea, the sky and the body test it at full size, where the error bars are made of people.
+
 ## The coined terms
 
 **Field Observation (FO).** A dated, located, sourced record of what was seen or measured, in the observer's first person. Numbered `FO-YYYY-NNN`, shelved as Open until an operation touches it.
