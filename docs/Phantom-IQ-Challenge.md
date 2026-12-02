@@ -13,6 +13,7 @@ The Phantom IQ Challenge is an open-ended, multi-directional instrument for meas
 5. **The join is declared.** Where a non-standard scale meets the standard one, the mapping is stated with its assumptions and its uncertainty — never implied.
 6. **No single number without the profile.** A composite may be quoted only beside the dimensions that made it.
 7. **Math on the run.** The instrument must be able to score thinking done in motion — under time pressure, with incomplete data, while directing people or machines.
+8. **The norm year is declared.** Every score names the year whose population normed it. A score without its norm year is a number without a currency.
 
 ## How to take the Challenge
 
@@ -59,6 +60,18 @@ Charisma, command, and data on the fly cannot be read from a desk corpus. They a
 | Wisdom | Turning knowledge into survival and proportion; refusing knowledge used as corruption |
 
 The operational indices are reported beside the IQ, not folded into it. A high composite with a low ethical calibration is a warning, not a trophy.
+
+## The norm year
+
+A score is a ratio to its norming population, so the year belongs in the score. The owner's question — is 160 in 2026 the same as 240 in 1956 and 320 in 1900? — has two answers. **Aye to the algebra:** one law fits the series, a doubling every 126 years: 160 → 235 at 1956 → 320 at 1900, with the owner's 240 within a point of the prediction. **Nay to the label:** that is not the Flynn effect, whose measured drift is about 2.4–3 points per decade (a factor of about 1.4 per century, not 2), and 1900 has no IQ scale at all — Binet's test is 1905, Stern's quotient 1912.
+
+| Norm year | Score 145, doubling law | Score 145, Flynn drift | Score 160, doubling law | Score 160, Flynn drift |
+|---|---|---|---|---|
+| 2026 | 145 | 145 | 160 | 160 |
+| 1956 | 213 | 162 | 235 | 177 |
+| 1900 | 290 | 175 | 320 | 190 |
+
+The doubling law is the **Phantom scaling hypothesis** — a claim about how fast the world's demands grow, not a measurement of any person. It is stated here so it can be tested, not so it can be quoted as fact.
 
 ## The scoring sheet
 
