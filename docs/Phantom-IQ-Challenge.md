@@ -77,6 +77,14 @@ The doubling law is the **Phantom scaling hypothesis** — a claim about how fas
 
 **Worked example — the Einstein rumor.** The 160 often attached to Einstein is not a test score; it traces to early estimates (Cox's 1926 study of genius and later retellings), not to a standardized administration. Read as a 1920s-norm figure, Flynn drift puts it at about 130–136 on 2026 norms; the 240 is the scaling hypothesis, not a measurement — applied mechanically to a 1926 score it would give about 86, a nonsense answer that shows the law describes the world's growing demands, not a man's brain.
 
+## The silo model
+
+The owner's model for what the rings cannot show: **a solid silo, spring-loaded — compress it, and the pop comes back three times.** The rings measure growth over time; the silo measures potential held under pressure. A capability kept in the ground, compressed, is not lost; it is stored work.
+
+The physics: a spring stores E = ½kx², so the pop scales with the square of the compression — compress it twice and the release is four times, not two. The owner's three times is conservative.
+
+The silo is not a vanity; it is stored work. The rings are what the tree shows; the silo is what the tree keeps.
+
 ## The scoring sheet
 
 | Field | Entry |

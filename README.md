@@ -35,6 +35,7 @@ The full phrasebook, with meanings, is in [docs/Phrasebook.md](docs/Phrasebook.m
 14. **A solid silo, spring-loaded: compress it and get three times the pop.**
 15. **The math that builds the model is not the math that tests the full scale.**
 16. **No Tower of Babel — a foot high for every thousand feet wide.**
+17. **Cross-sections of society: give us eight things and we will tell you one tale.**
 
 ## Coined terms
 

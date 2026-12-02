@@ -4,7 +4,7 @@
 
 The phrases are working rules, not decoration. Each one says how a record is made, kept, or corrected.
 
-## The thirteen phrases
+## The seventeen phrases
 
 **1. Field first, formula second.**
 The observation comes before the theory. A formula that cannot face the field is a hypothesis, not a result.
@@ -53,6 +53,9 @@ A model is a hypothesis with a shape. The sea, the sky and the body test it at f
 
 **16. No Tower of Babel — a foot high for every thousand feet wide.**
 The base is inclusion; the height is vanity. Evidence is heavy, so the foundation spreads the load: many arms, one tale, low and wide.
+
+**17. Cross-sections of society: give us eight things and we will tell you one tale.**
+The base is stronger when every cross-section is included — the shoeshine stand and the laboratory, the patient and the doctor, the human and the machine. An octopus has eight arms and one tale; the ledger is the same: many arms, one tale, no one outside the table.
 
 ## The coined terms
 
