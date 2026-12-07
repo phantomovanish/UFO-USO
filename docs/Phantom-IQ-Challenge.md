@@ -79,9 +79,9 @@ The doubling law is the **Phantom scaling hypothesis** — a claim about how fas
 
 ## The silo model
 
-The owner's model for what the rings cannot show: **a solid silo, spring-loaded — compress it, and the pop comes back three times.** The rings measure growth over time; the silo measures potential held under pressure. A capability kept in the ground, compressed, is not lost; it is stored work.
+The owner's model: **a solid silo, spring-loaded — compress it, and the pop comes back three times.** The rings measure growth over time; the silo measures potential held under pressure. A capability kept in the ground, compressed, is not lost; it is stored work.
 
-The physics: a spring stores E = ½kx², so the pop scales with the square of the compression — compress it twice and the release is four times, not two. The owner's three times is conservative.
+The spring: a compressed spring stores E = ½kx², so the release scales with the square of the compression — compress it twice and the release is four times, not two. The owner's three times is a hypothesis and a conservative lower bound, not a measurement; the test is fallible by design — compress it, measure the pop, and if it flops, Ker Plop.
 
 The silo is not a vanity; it is stored work. The rings are what the tree shows; the silo is what the tree keeps.
 
