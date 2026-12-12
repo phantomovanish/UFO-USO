@@ -4,7 +4,7 @@
 
 The phrases are working rules, not decoration. Each one says how a record is made, kept, or corrected.
 
-## The seventeen phrases
+## The eighteen phrases
 
 **1. Field first, formula second.**
 The observation comes before the theory. A formula that cannot face the field is a hypothesis, not a result.
@@ -56,6 +56,9 @@ The base is inclusion; the height is vanity. Evidence is heavy, so the foundatio
 
 **17. Cross-sections of society: give us eight things and we will tell you one tale.**
 The base is stronger when every cross-section is included — the shoeshine stand and the laboratory, the patient and the doctor, the human and the machine. An octopus has eight arms and one tale; the ledger is the same: many arms, one tale, no one outside the table.
+
+**18. Depends. How high?**
+When someone asks for the score, ask for the scale first. The number depends on the ruler; a score quoted without its scale is a rumor with a decimal point.
 
 ## The coined terms
 
