@@ -56,6 +56,7 @@ The full phrasebook, with meanings, is in [docs/Phrasebook.md](docs/Phrasebook.m
 - [Scientific Operation template](docs/Scientific-Operation-Template.md) — the method, the inputs, the error bars, the result.
 - [Phrasebook](docs/Phrasebook.md) — the coined phrases and terms, with their meanings.
 - [The Phantom IQ Challenge](docs/Phantom-IQ-Challenge.md) — the open-ended, audit-trail instrument: nine dimensions, two field tests, four operational indices, one profile.
+- [The Spring, the Three Times, and the Square Law](docs/spring-three-times.md) — verified Hooke's law, Duffing stiffening (`F = kx + αx³`), and gas-spring companion note (`EB-2026-12-11-01`).
 
 ## What belongs here — and what does not
 

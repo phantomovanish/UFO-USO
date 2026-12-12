@@ -83,6 +83,8 @@ The owner's model: **a solid silo, spring-loaded — compress it, and the pop co
 
 The spring: a compressed spring stores E = ½kx², so the release scales with the square of the compression — compress it twice and the release is four times, not two. The owner's three times is a hypothesis and a conservative lower bound, not a measurement; the test is fallible by design — compress it, measure the pop, and if it flops, Ker Plop.
 
+For the full linear, Duffing stiffening (`F = kx + αx³`), and gas-spring verification (`EB-2026-12-11-01`), including the 17-model numerical comparison table and House Rule 11 notes, see [The Spring, the Three Times, and the Square Law](spring-three-times.md).
+
 The silo is not a vanity; it is stored work. The rings are what the tree shows; the silo is what the tree keeps.
 
 ## The scoring sheet
