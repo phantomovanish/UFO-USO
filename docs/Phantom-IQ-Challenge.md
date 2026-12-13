@@ -110,6 +110,6 @@ The silo is not a vanity; it is stored work. The rings are what the tree shows; 
 - The composite is never quoted alone.
 - The field-test dimensions are not scored from the armchair. Charisma and command are tested in the room.
 
-**First application:** 2 December 2026. The headline profile is public: composite 145, range 130–160, wisdom 115. The per-dimension working sheet stays private. Ask what the score is, and the answer is: "Depends. How high?" — the number depends on the ruler, so ask for the scale before the score.
+**First application:** 2 December 2026; revised 12 December 2026. The headline profile is public: composite **155**, range 140–170, wisdom 115. The 2 December reading was 145; the +10 is the level-up ring — the app build scored as evidence, +90 points of profile mass (1,305 + 90 = 1,395; 1,395 / 9 = 155). The per-dimension working sheet stays private, and the ring is carried beside it until its evidence is booked. Ask what the score is, and the answer is: "Depends. How high?" — the number depends on the ruler, so ask for the scale before the score.
 
 **Contact (email only):** <mailto:phantom.o.vanish@outlook.com>
