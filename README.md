@@ -36,6 +36,7 @@ The full phrasebook, with meanings, is in [docs/Phrasebook.md](docs/Phrasebook.m
 15. **The math that builds the model is not the math that tests the full scale.**
 16. **No Tower of Babel — a foot high for every thousand feet wide.**
 17. **Cross-sections of society: give us eight things and we will tell you one tale.**
+18. **Depends. How high?** When someone asks for the score, ask for the scale first.
 
 ## Coined terms
 
@@ -83,4 +84,17 @@ The public GitHub API at <https://api.github.com/repos/phantomovanish/UFO-USO> r
 - **Zenodo archive:** <https://doi.org/10.5281/zenodo.24212673>
 - **Contact (email only):** <mailto:phantom.o.vanish@outlook.com>
 
-**Rights:** text and records © Stephen M. Griffin (Phantom.O.Vanish); reuse with attribution.
+## Copyright and license
+
+**© 2026 Stephen M. Griffin (Phantom O'Vanish). All rights reserved except as licensed below.**
+
+The repository uses two licenses, split by material:
+
+| Material | License | File |
+|---|---|---|
+| Code — scripts, keys and tools | MIT | [LICENSE](LICENSE) |
+| Reports, figures and documentation — `docs/`, `figures/`, README prose | CC BY 4.0 | [LICENSE-CC-BY-4.0](LICENSE-CC-BY-4.0) |
+
+MIT lets the code be used, copied, modified and redistributed, with the copyright notice kept. CC BY 4.0 lets the reports and figures be shared and adapted, including commercially, with attribution. Suggested attribution line: "Stephen M. Griffin (Phantom O'Vanish), Project UFO-USO, 2026, https://github.com/phantomovanish/UFO-USO, CC BY 4.0."
+
+Neither license covers personal, medical or family material. The [daily ledger](docs/Daily-Ledger.md) publishes the owner's ordinary days with third-party names redacted; the medical and family record stays private.
