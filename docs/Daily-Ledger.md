@@ -21,7 +21,7 @@ This is the personal side of the 360 picture: the ordinary days behind the work.
 | **L.** | The owner's partner — named by initial only, with her consent not assumed |
 | **her workplace** | Her employer — the company's name is not published here |
 
-One clause in the original entry referred to a private project that is deliberately buried; it is omitted from this public page, not paraphrased. Nothing else is changed: the prices, the arithmetic, the films and the words are the owner's.
+One clause was removed for privacy; nothing else is changed: the prices, the arithmetic, the films and the words are the owner's.
 
 ## License
 
